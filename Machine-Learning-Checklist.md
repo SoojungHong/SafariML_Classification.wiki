@@ -27,8 +27,7 @@ Launch, monitor, and maintain your system.
  Details 
 ===============
 
-
-Frame the Problem and Look at the Big Picture
+**Frame the Problem and Look at the Big Picture**
 Define the objective in business terms.
 
 How will your solution be used?
@@ -53,7 +52,7 @@ List the assumptions you (or others) have made so far.
 
 Verify assumptions if possible.
 
-Get the Data
+**Get the Data**
 Note: automate as much as possible so you can easily get fresh data.
 
 List the data you need and how much you need.
@@ -78,7 +77,7 @@ Check the size and type of data (time series, sample, geographical, etc.).
 
 Sample a test set, put it aside, and never look at it (no data snooping!).
 
-Explore the Data
+**Explore the Data**
 Note: try to get insights from a field expert for these steps.
 
 Create a copy of the data for exploration (sampling it down to a manageable size if necessary).
@@ -101,7 +100,7 @@ Type of distribution (Gaussian, uniform, logarithmic, etc.)
 
 For supervised learning tasks, identify the target attribute(s).
 
-Visualize the data.
+**Visualize the data.**
 
 Study the correlations between attributes.
 
@@ -130,7 +129,7 @@ To clean and prepare new data instances once your solution is live
 
 To make it easy to treat your preparation choices as hyperparameters
 
-Data cleaning:
+**Data cleaning:**
 
 Fix or remove outliers (optional).
 
@@ -140,7 +139,7 @@ Feature selection (optional):
 
 Drop the attributes that provide no useful information for the task.
 
-Feature engineering, where appropriate:
+**Feature engineering, where appropriate:**
 
 Discretize continuous features.
 
@@ -152,7 +151,7 @@ Aggregate features into promising new features.
 
 Feature scaling: standardize or normalize features.
 
-Short-List Promising Models
+**Short-List Promising Models**
 Notes:
 
 If the data is huge, you may want to sample smaller training sets so you can train many different models in a reasonable time (be aware that this penalizes complex models such as large neural nets or Random Forests).
@@ -161,7 +160,7 @@ Once again, try to automate these steps as much as possible.
 
 Train many quick and dirty models from different categories (e.g., linear, naive Bayes, SVM, Random Forests, neural net, etc.) using standard parameters.
 
-Measure and compare their performance.
+**Measure and compare their performance.**
 
 For each model, use N-fold cross-validation and compute the mean and standard deviation of the performance measure on the N folds.
 
@@ -177,7 +176,7 @@ Have one or two more quick iterations of the five previous steps.
 
 Short-list the top three to five most promising models, preferring models that make different types of errors.
 
-Fine-Tune the System
+**Fine-Tune the System**
 Notes:
 
 You will want to use as much data as possible for this step, especially as you move toward the end of fine-tuning.
@@ -197,7 +196,7 @@ Once you are confident about your final model, measure its performance on the te
 WARNING
 Don’t tweak your model after measuring the generalization error: you would just start overfitting the test set.
 
-Present Your Solution
+**Present Your Solution**
 Document what you have done.
 
 Create a nice presentation.
